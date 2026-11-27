@@ -1,6 +1,8 @@
 # Puzzle Game
 
-A JavaFX desktop app with two logic puzzles, Sudoku and Nonogram, each with an easy and a hard mode.
+A JavaFX desktop app with two logic puzzles, Sudoku and Nonogram, each with an easy and a hard mode and a timer.
+
+![Main menu, Sudoku and Nonogram screens](docs/screenshots/screens.png)
 
 ## How the puzzles are generated
 

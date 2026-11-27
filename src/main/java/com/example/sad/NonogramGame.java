@@ -23,9 +23,9 @@ import java.util.Objects;
 import java.util.Vector;
 
 public class NonogramGame extends Application {
-    private final ImageView blank = new ImageView(new Image(Objects.requireNonNull(getClass().getResourceAsStream("blank.png"))));
-    private final ImageView delete = new ImageView(new Image(Objects.requireNonNull(getClass().getResourceAsStream("delete.png"))));
-    private final ImageView fill = new ImageView(new Image(Objects.requireNonNull(getClass().getResourceAsStream("fill.png"))));
+    private final ImageView blank = new ImageView(new Image(Objects.requireNonNull(getClass().getResourceAsStream("Blank.png"))));
+    private final ImageView delete = new ImageView(new Image(Objects.requireNonNull(getClass().getResourceAsStream("Delete.png"))));
+    private final ImageView fill = new ImageView(new Image(Objects.requireNonNull(getClass().getResourceAsStream("Fill.png"))));
     private boolean stopTimer = true;
     private Text finishText;
     private Text timerText;
@@ -120,7 +120,7 @@ public class NonogramGame extends Application {
     }
     private ImageView createCell(int row, int col) {
 
-        ImageView cell = new ImageView(new Image(Objects.requireNonNull(getClass().getResourceAsStream("blank.png"))));
+        ImageView cell = new ImageView(new Image(Objects.requireNonNull(getClass().getResourceAsStream("Blank.png"))));
 
         cell.setFitWidth(sizeCell);
         cell.setFitHeight(sizeCell);
